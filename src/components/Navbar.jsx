@@ -6,7 +6,12 @@ export default function Navbar() {
   return (
     <header className="navbar">
       <a href="#top" className="navbar__brand" aria-label={t.brand}>
-        <img src="/icons/favicon.png" alt="" width="36" height="36" />
+       <img
+  src={`${import.meta.env.BASE_URL}icons/favicon.png`}
+  alt=""
+  width="36"
+  height="36"
+/>
       </a>
       <nav className="navbar__links" aria-label="Main">
         <a href="#menu">{t.nav.menu}</a>
