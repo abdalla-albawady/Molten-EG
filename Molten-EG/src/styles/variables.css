@@ -1,0 +1,15 @@
+/* Brand tokens. Colors are estimated from the menu image; replace with official values if available. */
+:root {
+  --pink: #f5bac7;
+  --berry: #b83153;
+  --cream: #fff3ee;
+  --cocoa: #431c24;
+
+  --font-script: "Cookie", "Baloo Bhaijaan 2", cursive;
+  --font-body: "Baloo Bhaijaan 2", "Poppins", system-ui, sans-serif;
+  --font-label: "Poppins", "Baloo Bhaijaan 2", sans-serif;
+
+  --space: 1rem;
+  --radius: 999px;
+  --max-width: 40rem;
+}

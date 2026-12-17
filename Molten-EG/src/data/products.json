@@ -1,0 +1,14 @@
+{
+  "categories": [
+    { "id": "cookies" },
+    { "id": "pancakes" },
+    { "id": "drinks" }
+  ],
+  "products": [
+    { "id": "classic-cookie", "category": "cookies", "price": 80, "available": true, "image": "/images/cookie-stack.png" },
+    { "id": "scoop-cookie", "category": "cookies", "price": 100, "available": true, "image": "/images/cookie-gooey.png" },
+    { "id": "add-ice-cream", "category": "cookies", "price": 25, "available": true, "addon": true, "image": null },
+    { "id": "pancake", "category": "pancakes", "price": 120, "available": true, "image": null },
+    { "id": "water", "category": "drinks", "price": 10, "available": true, "image": null }
+  ]
+}

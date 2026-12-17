@@ -1,0 +1,15 @@
+/* Mobile-first: base styles target phones. These breakpoints only add. */
+@media (min-width: 40rem) {
+  body { font-size: 1.125rem; }
+  .navbar { padding-inline: 2rem; }
+  .card__img { width: 7rem; }
+  .info { grid-template-columns: repeat(3, 1fr); }
+}
+@media (min-width: 64rem) {
+  :root { --max-width: 46rem; }
+  .hero { padding-block: 3.5rem; }
+}
+@media (max-width: 22rem) {
+  .navbar__links { display: none; }
+  .card__img { width: 4rem; }
+}

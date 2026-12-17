@@ -1,0 +1,41 @@
+{
+  "dir": "rtl",
+  "langName": "English",
+  "brand": "Molten",
+  "keywords": "طازج · دافئ · ذايب",
+  "nav": { "menu": "المنيو", "findUs": "تلاقينا فين" },
+  "hero": {
+    "tagline": "الحياة أحلى لما تكون Molten",
+    "intro": "كوكيز وبانكيك ومشروبات. شوف المنيو.",
+    "cta": "اكتشف المنيو"
+  },
+  "menu": {
+    "title": "المنيو",
+    "all": "الكل",
+    "pricesIn": "كل الأسعار بالجنيه المصري",
+    "currency": "جنيه",
+    "soldOut": "غير متاح",
+    "addOn": "إضافة",
+    "filterLabel": "أقسام المنيو"
+  },
+  "categories": { "cookies": "كوكيز", "pancakes": "بانكيك", "drinks": "مشروبات" },
+  "products": {
+    "classic-cookie": { "name": "كلاسيك كوكي", "description": "" },
+    "scoop-cookie": { "name": "سكوب كوكي", "description": "" },
+    "add-ice-cream": { "name": "أضف آيس كريم", "description": "" },
+    "pancake": { "name": "بانكيك", "description": "" },
+    "water": { "name": "مياه", "description": "" }
+  },
+  "findUs": {
+    "title": "تلاقينا فين",
+    "address": "العنوان",
+    "hours": "مواعيد العمل",
+    "contact": "تواصل معانا",
+    "soon": "التفاصيل قريباً",
+    "openMap": "افتح في خرائط جوجل",
+    "instagram": "إنستجرام",
+    "tiktok": "تيك توك",
+    "email": "راسلنا"
+  },
+  "footer": { "rights": "Molten. جميع الحقوق محفوظة.", "closing": "ذايب أوي مينفعش يتقسم!" }
+}

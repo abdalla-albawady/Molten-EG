@@ -1,0 +1,41 @@
+{
+  "dir": "ltr",
+  "langName": "العربية",
+  "brand": "Molten",
+  "keywords": "Fresh · Warm · Melty",
+  "nav": { "menu": "Menu", "findUs": "Find us" },
+  "hero": {
+    "tagline": "Life's Better When It's Molten",
+    "intro": "Cookies, pancakes and drinks. See what's on the menu.",
+    "cta": "Explore our menu"
+  },
+  "menu": {
+    "title": "Menu",
+    "all": "All",
+    "pricesIn": "All prices in EGP",
+    "currency": "EGP",
+    "soldOut": "Sold out",
+    "addOn": "Add-on",
+    "filterLabel": "Menu categories"
+  },
+  "categories": { "cookies": "Cookies", "pancakes": "Pancakes", "drinks": "Drinks" },
+  "products": {
+    "classic-cookie": { "name": "Classic Cookie", "description": "" },
+    "scoop-cookie": { "name": "Scoop Cookie", "description": "" },
+    "add-ice-cream": { "name": "Add ice cream", "description": "" },
+    "pancake": { "name": "Pancake", "description": "" },
+    "water": { "name": "Water", "description": "" }
+  },
+  "findUs": {
+    "title": "Find us",
+    "address": "Address",
+    "hours": "Opening hours",
+    "contact": "Contact",
+    "soon": "Details coming soon",
+    "openMap": "Open in Google Maps",
+    "instagram": "Instagram",
+    "tiktok": "TikTok",
+    "email": "Email us"
+  },
+  "footer": { "rights": "Molten. All rights reserved.", "closing": "too melty to share!" }
+}
